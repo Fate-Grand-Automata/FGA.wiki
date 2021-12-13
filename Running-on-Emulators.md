@@ -15,8 +15,6 @@ On Nox, FGA needs Root to work since MediaProjection doesn't seem to work.
 
 On Bluestacks you can use FGA without Root.
 
-> Blustacks 64-bit instance doesn't work with FGA. You'll have to use a 32-bit instance.
-
 #### Bluestacks on Windows needs extra steps
 Change to Compatibility Graphics Engine:
 
@@ -24,3 +22,21 @@ Change to Compatibility Graphics Engine:
 - Go to `Engine` tab.
 - Set `Graphics Engine` to `Compatibility`.
 - Save settings and Restart Bluestacks.
+
+#### Running FGA on 64-bit
+
+You'll need to enable root mode in Bluestacks and FGA:
+1. Close Bluestacks
+2. Open `C:\ProgramData\BlueStacks_nxt\bluestacks.conf` with an editor
+3. Look for lines ending with `.enable_root_access="0"`, one for each Bluestacks instance. Set all of them to `"1"`.
+4. Change `bst.feature.rooting="0"` to `bst.feature.rooting="1"`
+5. Save the file
+6. Right click on the file, mark the file as `Read only`
+7. Start Bluestacks again
+8. Open FGA and enable `Use Root for Screenshots` under `More options` -> `Advanced`
+
+If you want to make changes to a Bluestacks instance, for example change the resolution, you will have to disable `Read only` again, change the settings, and then do steps 4 to 7 again.
+
+## MEmu
+
+Just enabling `Use Root for Screenshots` under `More options` -> `Advanced` should be enough, MEmu comes pre-rooted.
