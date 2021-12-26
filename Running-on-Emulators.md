@@ -15,6 +15,7 @@ On Nox, FGA needs Root to work since MediaProjection doesn't seem to work.
 
 - Make sure you're running Bluestacks 5.
 - Use a 32 bit Android instance
+- DON'T use root for screenshots.
 - Change to Compatibility Graphics Engine:
   - Open Bluestack's settings
   - Go to `Engine` tab.
