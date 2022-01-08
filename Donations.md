@@ -53,3 +53,6 @@ Thank you for your support.
 | Kenneth Burcham                 | $ 10.00 USD |
 | ---                             | $ 50.00 USD |
 | Javier Alejandro Bahena Nuñez   | $ 4.57 USD |
+| Amir Fuhaira Bin Mohd Fuad      | $ 10.00 USD |
+| William Lu                      | $ 20.00 USD |
+| ZenMagus                        | $ 5.00 USD |
