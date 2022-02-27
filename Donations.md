@@ -56,3 +56,5 @@ Thank you for your support.
 | Amir Fuhaira Bin Mohd Fuad      | $ 10.00 USD |
 | William Lu                      | $ 20.00 USD |
 | ZenMagus                        | $ 5.00 USD |
+| Eikel Perez | $ 5.00 USD |
+| Willard McDougal | $ 50.00 USD |
