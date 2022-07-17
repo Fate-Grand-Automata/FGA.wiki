@@ -17,13 +17,15 @@ FGO should fill the entire screen      | FGO should be centered on screen with b
 <img src="img/inside.jpg" width="300"> | <img src="img/outside-notchless.jpg" width="300">                     | <img src="img/outside.jpg" width="300">
 
 ## When to use Ignore notch calculation?
-If your phone has a notch, but the notch area is also filled by blue borders, turn ON `Ignore Notch calculation`.
+Only use Ignore Notch on CN and TW servers, otherwise it has no effect.
 
-**NOTE:** `Ignore notch calculation` is NOT needed on servers with the wide-screen update (JP/KR).
+If you're playing on CN or TW using a device with notch and FGO fills the notch, enable Ignore notch calculation. Otherwise leave it disabled.
 
 ## FGO looks different on my phone
 
 ### CASE 1: Borders around FGO are black
+
+On some devices like OnePlus, the black bars on the sides are caused by gesture navigation. See CASE 2 for the solution.
 
 If FGO is centred on the screen, even if the borders are black, then it might work as it is. If this is case and your phone has a notch, turn ON 'Ignore Notch calculation'.
 
@@ -33,6 +35,7 @@ Only if that doesn't work, check if you can make FGA full-screen too.
 For example, this won't work:  
 <img src="img/samsung-black.jpg" width="300">
 
+Fullscreen settings per manufacturer:
 <table>
   <tr>
     <th>Samsung</th>
