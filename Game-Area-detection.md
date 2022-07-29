@@ -1,25 +1,11 @@
 ## How FGO should look with wide-screen update
 
-**JP, KR, NA:** Should fill the entire screen including the notch.    
-**CN:** Turn ON `More options/Advanced/Ignore notch calculation` if FGO doesn't leave the notch area black.
+**JP, CN, KR, NA:** Should fill the entire screen including the notch.    
+**TW:** Turn ON `More options/Advanced/Ignore notch calculation` if FGO doesn't leave the notch area black.
+
+Only use Ignore Notch on TW servers, otherwise it has no effect.
 
 There should be no black bars on the screen. If there are, switch your phone from Gesture Navigation to 3-button navigation.
-
-## How FGO should look on TW
-
-For FGA to work, FGO should be centered on your phone's screen excluding notch (hole on screen for front camera)
-
-This is what your phone should look like:
-
-16:9                                   | Not 16:9, no notch                                                    | Not 16:9, has notch 
----------------------------------------|-----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------
-FGO should fill the entire screen      | FGO should be centered on screen with blue borders (no black borders) | FGO should be centered in the area exluding notch with blue borders. Notch area should be black.
-<img src="img/inside.jpg" width="300"> | <img src="img/outside-notchless.jpg" width="300">                     | <img src="img/outside.jpg" width="300">
-
-## When to use Ignore notch calculation?
-Only use Ignore Notch on CN and TW servers, otherwise it has no effect.
-
-If you're playing on CN or TW using a device with notch and FGO fills the notch, enable Ignore notch calculation. Otherwise leave it disabled.
 
 ## FGO looks different on my phone
 
