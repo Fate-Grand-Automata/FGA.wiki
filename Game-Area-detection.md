@@ -5,29 +5,47 @@
 
 Only use Ignore Notch on TW servers, otherwise it has no effect.
 
-There should be no black bars on the screen. If there are, switch your phone from Gesture Navigation to 3-button navigation.
+There should be no black bars on the screen.
 
 ## FGO looks different on my phone
 
 ### CASE 1: Borders around FGO are black
 
-On some devices like OnePlus, the black bars on the sides are caused by gesture navigation. See CASE 2 for the solution.
+On some devices, FGO isn't covering the full screen. This could be because of system settings or because of Android 12 Gesture Navigation.
 
-If FGO is centred on the screen, even if the borders are black, then it might work as it is. If this is case and your phone has a notch, turn ON 'Ignore Notch calculation'.
-
-Otherwise, you'll have to make FGO a full-screen app.  
-Only if that doesn't work, check if you can make FGA full-screen too.
-
-For example, this won't work:  
+This is an example which causes problems for FGA:  
 <img src="img/samsung-black.jpg" width="300">
+
+If your device is made by Huawei, LG, Samsung or Xiaomi, you can fix the black bars with System Settings.
 
 Fullscreen settings per manufacturer:
 <table>
   <tr>
-    <th>Samsung</th>
-    <th>Huawei</th>
+    <th>Manufacturer</th>
+    <th>Guide</th>
   </tr>
   <tr>
+    <td>Huawei</td>
+    <td>
+      <ul>
+        <li>Open <em>Settings</em> app</li>
+        <li>Go to <em>Display & brightness > <br />More display settings > Full-Screen Display</em></li>
+        <li>Turn ON the switch for FGO</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>LG</td>
+    <td>
+      <ul>
+        <li>Open <em>Settings</em> app</li>
+        <li>Go to <em>Display > App scaling</em></li>
+        <li>Set FGO to Full Screen</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>Samsung</td>
     <td>
       <ul>
         <li>Open <em>Settings</em> app</li>
@@ -35,15 +53,20 @@ Fullscreen settings per manufacturer:
         <li>Turn ON the switch for FGO</li>
       </ul>
     </td>
+  </tr>
+  <tr>
+    <td>Xiaomi</td>
     <td>
       <ul>
         <li>Open <em>Settings</em> app</li>
-        <li>Go to <em>Display & brightness > More display settings > Full-Screen Display</em></li>
+        <li>Go to <em>Display > Fullscreen mode</em></li>
         <li>Turn ON the switch for FGO</li>
       </ul>
     </td>
   </tr>
 </table>
+
+If you have any other device, try switching to 3-Button Navigation (Triangle, Circle, Square). If that doesn't work or you want to keep using Gesture Navigation Mode, check the [Custom Game Area megathread](https://github.com/Fate-Grand-Automata/FGA/issues/1347).
 
 ### CASE 2: Your phone has borders around FGO even at the bottom of screen
 
@@ -56,6 +79,8 @@ The black border are for gesture navigation.
 To get rid of them:
 - Go to `Settings > System > Gestures > System Navigation`.
 - Change to `3-button navigation`.
+
+If that doesn't work, check the [Custom Game Area megathread](https://github.com/Fate-Grand-Automata/FGA/issues/1347).
 
 ### CASE 3: Your phone is Android 7 or 8 and has a notch
 
