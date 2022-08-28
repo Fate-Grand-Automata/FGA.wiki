@@ -29,7 +29,7 @@ Fullscreen settings per manufacturer:
     <td>
       <ul>
         <li>Open <em>Settings</em> app</li>
-        <li>Go to <em>Display & brightness > <br />More display settings > Full-Screen Display</em></li>
+        <li>Go to <em>Display & brightness > More display settings > Full-Screen Display</em></li>
         <li>Turn ON the switch for FGO</li>
       </ul>
     </td>
