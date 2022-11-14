@@ -1,7 +1,3 @@
-# FGA doesn't seem to work on latest version of Nox
-
-Make sure you're using Android 7 version of these emulators
-
 ## Nox
 
 On Nox, FGA needs Root to work since MediaProjection doesn't seem to work.
