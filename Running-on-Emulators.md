@@ -25,5 +25,5 @@ On Nox, FGA needs Root to work since MediaProjection doesn't seem to work.
 
 ## MEmu
 
-- Enable Root Mode in the `Engine` settings
+- Enable Root Mode in the MEmu's `Engine` settings
 - Enable `Use Root for Screenshots` under `More options` -> `Advanced`
