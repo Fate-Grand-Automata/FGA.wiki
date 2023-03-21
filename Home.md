@@ -11,7 +11,6 @@ We won't provide support for:
 1. Re-rolling scripts
 2. Automatically logging in at the reset times
 3. Doing the story for you
-4. Modded game APKs
-5. Messing with the game data or network connections
-6. Playing with screen turned OFF or FGO not in foreground
-7. Playing offline (someone did DM me for this if you're wondering)
+4. Messing with the game data or network connections
+5. Playing with screen turned OFF or FGO not in foreground
+6. Playing offline (someone did DM me for this if you're wondering)
