@@ -6,14 +6,6 @@ This is a quick-fix for battery optimization issues.
 Don't use other screen recorders with FGA, if you do, force-stop FGA if it doesn't work properly.  
 When recording for bug-reports for FGA, use the inbuilt recorder from `More options/Advanced/Record screen`.
 
-## PlayStore?
-No more ([#616](https://github.com/Fate-Grand-Automata/FGA/issues/616)).
-Download it from [here](https://github.com/Fate-Grand-Automata/FGA/releases)
-
-## Error on install?
-Android 7 or above needed.  
-The latest version of Nox doesn't work.
-
 ## Where's 'Script Mode', Lottery, FP, Support Image Maker?
 The app automatically detects which script can be run on the current screen.  
 It will show the relevant option when you click on the PLAY button.  
@@ -75,21 +67,6 @@ Is it just your phone lagging badly? If so, either get a new phone or try increa
 ## Where should I place the PLAY button?
 
 Bottom-left corner is ideal. While you can drag the button around to other places, there is a possibility of screwing things up if it comes in the way of image matching.
-
-## Merlin's costume is not detected
-
-For a long time, a wrong Merlin image was part of FGA. It was corrected in version 1474.
-
-If you see a colored image in your Support/Merlin folder, you need to correct the image:
-
-1. Install latest canary
-2. Delete merlin_c.png in your Merlin support folder
-3. Go to FGA's `More Options` -> `Storage` and choose `Extract Default Support Images`
-4. Stop FGA's accessibility service
-5. Force close FGA and clear its cache
-6. Restart FGA
-
-After that, Merlin's costume should be detected.
 
 ## Why is FGA opening Servant details at the start of the battle?
 
