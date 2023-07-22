@@ -23,3 +23,7 @@ On Nox, FGA needs Root to work since MediaProjection doesn't seem to work.
 
 - Enable Root Mode in the MEmu's `Engine` settings
 - Enable `Use Root for Screenshots` under `More options` -> `Advanced`
+
+## LDPLAYER 
+
+- Works without needing any changes to ldplayer settings 
