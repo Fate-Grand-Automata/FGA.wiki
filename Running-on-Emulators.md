@@ -9,13 +9,15 @@ On Nox, FGA needs Root to work since MediaProjection doesn't seem to work.
 
 ## Bluestacks
 
-- Make sure you're running Bluestacks 5.
-- Use a 32 bit Android instance
-- DON'T use root for screenshots.
-- Change to Compatibility Graphics Engine:
+These settings are tested, some other may also work:
+
+- Install Bluestacks X
+- Create a 64-bit Pie instance in the Multi-Instance Manager
+- DON'T use root for screenshots
+- Change to High Performance mode:
   - Open Bluestack's settings
-  - Go to `Engine` tab.
-  - Set `Graphics Engine` to `Compatibility`.
+  - Go to `Performance` tab.
+  - Set `Performancer mode` to `High Performance`
   - Save settings and Restart Bluestacks.
 - In order to start the FGA service, rotate the screen to portrait mode first. See [this comment](https://github.com/Fate-Grand-Automata/FGA/issues/967#issuecomment-974652785) for more details.
 
