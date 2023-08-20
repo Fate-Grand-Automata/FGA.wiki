@@ -19,6 +19,7 @@ These settings are tested, some other may also work:
   - Go to `Performance` tab.
   - Set `Performancer mode` to `High Performance`
   - Save settings and Restart Bluestacks.
+- Install FGA from the Play Store, not from Github
 - In order to start the FGA service, rotate the screen to portrait mode first. See [this comment](https://github.com/Fate-Grand-Automata/FGA/issues/967#issuecomment-974652785) for more details.
 
 ## MEmu
