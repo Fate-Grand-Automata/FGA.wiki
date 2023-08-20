@@ -12,8 +12,7 @@ On Nox, FGA needs Root to work since MediaProjection doesn't seem to work.
 These settings are tested, some other may also work:
 
 - Install Bluestacks X
-- Start as Admin
-- Create a 64-bit Pie instance in the Multi-Instance Manager
+- Start the Multi-Instance Manager as Admin and create a 64-bit Pie instance in the 
 - DON'T use root for screenshots
 - Change to High Performance mode:
   - Open Bluestack's settings
