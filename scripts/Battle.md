@@ -68,7 +68,7 @@ This in-depth tutorial will cover on creating scripts that will use 'Skills', 'N
 
 Find the below icon and label and select it.
 
-![Battle Configs image](https://cdn.discordapp.com/attachments/1127606706420068372/1127616861782147154/20230709_100604.jpg "Battle Configs")
+![Battle Configs image](https://i.imgur.com/gHvukdq.jpeg "Battle Configs")
 
 ## Step 2 - Create new script with the floating action button.
 
