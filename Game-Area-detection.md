@@ -1,6 +1,6 @@
 ## How FGO should look with wide-screen update
 
-**JP, CN, KR, NA:** Should fill the entire screen including the notch.    
+**JP, CN, KR, NA:** Should fill the entire screen including the notch.\
 **TW:** Turn ON `More options/Advanced/Ignore notch calculation` if FGO doesn't leave the notch area black.
 
 Only use Ignore Notch on TW servers, otherwise it has no effect.
@@ -13,12 +13,12 @@ There should be no black bars on the screen.
 
 On some devices, FGO isn't covering the full screen. This could be because of system settings or because of Android 12 Gesture Navigation.
 
-This is an example which causes problems for FGA:  
-<img src="img/samsung-black.jpg" width="300">
+This is an example which causes problems for FGA:\ <img src="img/samsung-black.jpg" width="300">
 
 If your device is made by Huawei, LG, Samsung or Xiaomi, you can fix the black bars with System Settings.
 
 Fullscreen settings per manufacturer:
+
 <table>
   <tr>
     <th>Manufacturer</th>
@@ -71,14 +71,14 @@ If you have any other device, try switching to 3-Button Navigation (Triangle, Ci
 ### CASE 2: Your phone has borders around FGO even at the bottom of screen
 
 LGv60                                  | Google Pixel 4L
----------------------------------------|-----------------------
-<img src="img/lg-v60.png" width="300"> | <img src="img/pixel-4L.png" width="300">
+\---------------------------------------|----------------------- <img src="img/lg-v60.png" width="300"> | <img src="img/pixel-4L.png" width="300">
 
 The black border are for gesture navigation.
 
 To get rid of them:
-- Go to `Settings > System > Gestures > System Navigation`.
-- Change to `3-button navigation`.
+
+*   Go to `Settings > System > Gestures > System Navigation`.
+*   Change to `3-button navigation`.
 
 If that doesn't work, check the [Custom Game Area megathread](https://github.com/Fate-Grand-Automata/FGA/issues/1347).
 
