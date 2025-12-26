@@ -30,3 +30,8 @@ These settings are tested, some other may also work:
 ## LDPLAYER
 
 *   Works without needing any changes to ldplayer settings
+
+## MuMu 
+
+*  You have to disable "Keep running in the background" in the main emulator settings to make the play button appear
+<img width="903" height="229" alt="image" src="https://github.com/user-attachments/assets/9686d245-97d0-4842-ae2d-21f8b6f41550" />
