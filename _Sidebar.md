@@ -26,6 +26,7 @@
 *   [More Options](More-Options)
 *   [Fine-tune](Fine-tune)
 *   [Game Area detection](Game-Area-detection)
+*   [Shizuku](Shizuku)
 *   [Emulators](Running-on-Emulators)
 
 **About**
