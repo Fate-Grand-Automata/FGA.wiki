@@ -90,9 +90,9 @@ Some phones restrict wireless debugging. Shizuku then doesn't start, or it start
 
 1.  Stop the FGA service if it's running.
 
-2.  Go to `More options` → `Advanced` and turn on **Use Shizuku instead of Accessibility and screen capture**.
+2.  Go to **Settings** → **Advanced** and turn on **Use Shizuku**.
 
-    ![Use Shizuku instead of Accessibility and screen capture in More options, Advanced](img/shizuku/fga-setting.png)
+    ![Use Shizuku in Settings, Advanced](img/shizuku/fga-setting.png)
 
 3.  Shizuku asks whether FGA may use it. Tap **Always allow** (**Allow all the time** in the original Shizuku app).
 
